@@ -1,0 +1,67 @@
+{
+  "name": "liner-quick-answer",
+  "title": "Liner Quick Answer",
+  "description": "Explain selected text with Liner Quick Answer and cited web sources.",
+  "icon": "liner-mark.png",
+  "author": "liner",
+  "license": "MIT",
+  "private": true,
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity",
+    "Developer Tools"
+  ],
+  "keywords": [
+    "liner",
+    "quick-answer",
+    "answer",
+    "citations",
+    "lookup"
+  ],
+  "commands": [
+    {
+      "name": "quick-answer",
+      "title": "Quick Answer",
+      "subtitle": "Liner",
+      "description": "Get a concise explanation for selected text or an entered query.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Text to explain",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "apiKey",
+          "title": "Liner API Key",
+          "description": "API key for the Liner Platform Quick Answer API.",
+          "type": "password",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "1.104.18",
+    "react": "19.2.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "2.0.4",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "eslint": "9.39.1",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "ray develop",
+    "build": "ray build -e dist",
+    "lint": "ray lint --relaxed",
+    "typecheck": "tsc --noEmit"
+  }
+}
